@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/star10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/star10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11" : {
+      "file_name" : "downloads/star11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/star11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "六条箭头从时间向外延伸，把一天的活动串成一圈。莓紫、靛蓝、青绿，三种渐变可选。\n\n## 抬腕看一圈\n上排读小时，下排读分钟，时间下方是月日。左侧弧线显示步数目标进度，右侧显示热量目标进度。沿着箭头还能看到电量、心率、睡眠时长、步数、消耗的热量和天气。气温以摄氏度显示，睡眠按小时计，7.5 小时就是 7 小时 30 分钟。\n\n## 轻点查看详情\n点电量打开设置，点步数或热量打开活力指标。点睡眠、心率或气温，就能进入对应应用查看详情。",
+    "icon" : "media/icon.png",
+    "id" : "979839591204",
+    "name" : "星轨回环",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
